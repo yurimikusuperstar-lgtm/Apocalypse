@@ -1,0 +1,482 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>For Fofo ♡</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+
+<style>
+    *{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+body{
+
+background:#000;
+overflow-x:hidden;
+font-family:Poppins,sans-serif;
+display:flex;
+justify-content:center;
+align-items:center;
+min-height:100vh;
+padding:60px 0;
+
+}
+
+/* Fondo */
+
+.stars{
+
+position:fixed;
+
+width:100%;
+
+height:100%;
+
+background-image:
+radial-gradient(#ff8fd8 1px,transparent 1px),
+radial-gradient(#ffffff 1px,transparent 1px);
+
+background-size:55px 55px,100px 100px;
+
+opacity:.35;
+
+animation:move 18s linear infinite;
+
+z-index:-2;
+
+}
+
+@keyframes move{
+
+from{
+transform:translateY(0);
+}
+
+to{
+transform:translateY(-120px);
+}
+
+}
+
+.card{
+
+position:relative;
+
+width:760px;
+
+padding:55px;
+
+background:rgba(8,8,8,.92);
+
+border:2px solid #ff4fc4;
+
+border-radius:22px;
+
+box-shadow:
+0 0 15px #ff4fc4,
+0 0 40px #ff4fc4,
+0 0 80px rgba(255,0,180,.4);
+
+}
+
+.header{
+
+display:flex;
+
+flex-direction:column;
+
+align-items:center;
+
+}
+
+.line{
+
+width:250px;
+
+height:2px;
+
+margin:18px 0;
+
+background:linear-gradient(to right,transparent,#ff6ad5,#ffd1ef,#ff6ad5,transparent);
+
+box-shadow:
+
+0 0 10px hotpink,
+
+0 0 25px deeppink;
+
+}
+
+h1{
+
+font-family:"Dancing Script",cursive;
+
+font-size:65px;
+
+color:#ffc8ef;
+
+text-shadow:
+
+0 0 10px hotpink,
+
+0 0 25px deeppink,
+
+0 0 50px hotpink;
+
+}
+
+.from{
+
+color:#ff9ad9;
+
+letter-spacing:4px;
+
+margin-top:8px;
+
+text-shadow:0 0 12px hotpink;
+
+}.photo{
+
+position:relative;
+
+display:flex;
+
+justify-content:center;
+
+margin:35px 0 45px;
+
+}
+
+.photo img{
+
+width:320px;
+
+padding:8px;
+
+background:black;
+
+border:2px solid #ff73d8;
+
+border-radius:18px;
+
+box-shadow:
+0 0 10px #ff73d8,
+0 0 25px hotpink,
+0 0 50px deeppink,
+0 0 80px rgba(255,20,147,.6);
+
+transition:.4s;
+
+}
+
+.photo img:hover{
+
+transform:scale(1.04);
+
+box-shadow:
+0 0 15px white,
+0 0 30px hotpink,
+0 0 55px deeppink,
+0 0 90px hotpink;
+
+}
+
+.sparkle{
+
+position:absolute;
+
+font-size:28px;
+
+color:#ffd5f2;
+
+text-shadow:
+0 0 10px white,
+0 0 20px hotpink,
+0 0 35px deeppink;
+
+animation:twinkle 2s infinite alternate;
+
+}
+
+.tl{
+
+top:-15px;
+
+left:170px;
+
+}
+
+.tr{
+
+top:-15px;
+
+right:170px;
+
+}
+
+.bl{
+
+bottom:-15px;
+
+left:170px;
+
+}
+
+.br{
+
+bottom:-15px;
+
+right:170px;
+
+}
+
+@keyframes twinkle{
+
+0%{
+
+opacity:.5;
+
+transform:scale(.8) rotate(-10deg);
+
+}
+
+100%{
+
+opacity:1;
+
+transform:scale(1.2) rotate(10deg);
+
+}
+
+}
+
+.message{
+
+color:#ffd9f5;
+
+font-size:18px;
+
+line-height:2.1;
+
+text-align:center;
+
+text-shadow:
+0 0 10px rgba(255,105,180,.45);
+
+}
+
+.message p{
+
+margin-bottom:22px;
+
+}
+
+.signature{
+
+margin-top:45px;
+
+text-align:center;
+
+font-family:"Dancing Script",cursive;
+
+font-size:44px;
+
+color:#ffc7ef;
+
+text-shadow:
+0 0 10px hotpink,
+0 0 25px deeppink,
+0 0 45px hotpink;
+
+line-height:1.6;
+
+}
+
+.signature span{
+
+font-size:30px;
+
+display:block;
+
+margin-top:10px;
+
+}
+
+.heart{
+
+position:fixed;
+
+color:#ff77d5;
+
+opacity:.8;
+
+pointer-events:none;
+
+animation:float linear infinite;
+
+}
+
+@keyframes float{
+
+from{
+
+transform:translateY(100vh);
+
+}
+
+to{
+
+transform:translateY(-120vh);
+
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="stars"></div>
+
+<div class="card">
+
+<div class="header">
+
+<div class="line"></div>
+
+<h1>For: Fofo ♡</h1>
+
+<p class="from">
+
+From: Yuri
+
+</p>
+
+<div class="line"></div>
+
+</div>
+
+<div class="photo">
+
+<span class="sparkle tl">✦</span>
+
+<span class="sparkle tr">♡</span>
+
+<img src="https://i.pinimg.com/originals/08/b1/d1/08b1d189104bfac115b61c6e46576383.gif">
+
+<span class="sparkle bl">♡</span>
+
+<span class="sparkle br">✦</span>
+
+</div>
+<div class="music-player">
+<font align="Center"">
+<p>
+
+♪ Now Playing ♪
+
+</p>
+
+<audio controls id="player">
+
+<source src="music/Blue.mp3" type="audio/mpeg">
+
+</audio>
+
+</div>
+</font>
+<div class="message">
+    <p>
+Quería hablar contigo porque creo que el chiste de que éramos novios empezó a sentirse un poquito serio y no quería dejar pasar eso sin decir nada.
+</p>
+
+<p>
+Me caes muchísimo bien y disfruto hablar contigo.
+</p>
+
+<p>
+Si algún día en el futuro las circunstancias fueran diferentes, no voy a negar que eres una persona que me parece muy interesante y me gustaría conocerte más.
+</p>
+
+<p>
+Pero hoy tengo novio y, aunque mi relación tenga muchos problemas, no quiero empezar algo con otra persona mientras siga en ella.
+</p>
+
+<p>
+No quiero darte falsas expectativas ni hacerte sentir como una segunda opción.
+</p>
+
+<p>
+Lo que sí me gustaría es que siguiéramos siendo amigos y conocernos sin esa presión.
+</p>
+
+<p>
+Si algún día la vida nos vuelve a poner en otro momento y ambos estamos solteros, ya veremos qué pasa.
+</p>
+
+<p>
+Pero no quiero prometerte algo que hoy no puedo cumplir.
+Realmente eres muy especial, y admiro tu belleza y tu manera tan expontanea y tímida de ser. Incluso me atrevería decir que me gustas, pero no quiero que pienses que quiero meterme contigo y con Fiallo al mismo tiempo. Las cosas entre él y yo son complicadas y es muy dificil de explicar y no quiero que pienses que te quiero de segunda opción ni que me esperes, te quiero muchísimo, pero quiero que nos conozcamos los suficiente para que cuando se de una oportunidad sea muy real ;3
+</p>
+<p>
+    Quiero que disfrutes la música y pienses en lo honesta que quiero ser contigo. Tómate el tiempo de pensar y responder si eso quieres, muak m
+</p>
+
+<div class="signature">
+
+✦────────────♡────────────✦
+
+<br><br>
+
+♡ tqm ♡
+
+<br>
+
+<span>
+
+— Yuri
+
+</span>
+
+</div>
+
+</div>
+</div>
+
+<script>
+
+for(let i=0;i<40;i++){
+
+let heart=document.createElement("div");
+
+heart.className="heart";
+
+heart.innerHTML=Math.random()>.5?"♡":"✦";
+
+heart.style.left=Math.random()*100+"vw";
+
+heart.style.fontSize=(14+Math.random()*20)+"px";
+
+heart.style.animationDuration=(8+Math.random()*12)+"s";
+
+heart.style.animationDelay=Math.random()*10+"s";
+
+document.body.appendChild(heart);
+
+}
+
+</script>
+
+</body>
+
+</html>
